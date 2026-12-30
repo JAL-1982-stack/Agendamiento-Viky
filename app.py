@@ -75,7 +75,21 @@ with tab_reservar:
         nombre = st.text_input("Tu nombre y apellido")
         telefono = st.text_input("Tu número de WhatsApp (ej. 0981...)")
         notas = st.text_area("Observaciones (opcional)", placeholder="Ej: largo del cabello, tono deseado, tipo de evento...")
+        # --- SECCIÓN DE MEDIOS DE PAGO ---
+        st.subheader("💳 Medios de pago")
+        metodo_pago = st.radio(
+            "Selecciona cómo deseas abonar:",
+            ["Efectivo en el local", "Transferencia bancaria / Alias", "Tarjeta en el local"]
+        )
 
+        if metodo_pago == "Transferencia bancaria / Alias":
+            st.info(
+                "*Datos para transferencia:*\n"
+                "- *Banco:* Banco Familiar\n"
+                "- *Titular:* Victoria Casco\n"
+                "- *Alias (C.I.):* 4433021\n\n"
+                "📌 Por favor, envía el comprobante al confirmar tu turno por WhatsApp."
+            )    
         if st.button("Confirmar agendamiento", type="primary"):
             if not nombre.strip() or not telefono.strip():
                 st.error("Por favor completa tu nombre y tu número de WhatsApp.")
@@ -89,7 +103,8 @@ with tab_reservar:
                     f"- Fecha: {fecha}\n"
                     f"- Hora: {hora}\n"
                     f"- Nombre: {nombre.strip()}\n"
-                    f"- Notas: {notas.strip() or 'Ninguna'}"
+                    f"- Notas: {notas.strip() or 'Ninguna'}\n"
+                    f"- Forma de pago: {metodo_pago}"
                 )
                 url_wa = f"https://wa.me/{MI_WHATSAPP}?text={quote(mensaje)}"
                 st.link_button("📲 Enviar comprobante por WhatsApp", url_wa)
