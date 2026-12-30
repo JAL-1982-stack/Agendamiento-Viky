@@ -17,7 +17,8 @@ HORARIOS_DISPONIBLES = [
 
 
 SERVICIOS = {
-    "Coloración completa": {"duracion": "6 hs", "precio": "Estimado Gs. 500.000"},
+    "Coloración global": {"duracion": "6 hs", "precio": "Estimado Gs. 600.000"},
+    "Coloración en gorro": {"duracion": "4 hs", "precio": "Estimado Gs. 400.000"},
     "Retoque de raíz": {"duracion": "2 hs", "precio": "Estimado Gs. 200.000"},
     "Tratamiento capilar (hidratación / nutrición / reconstrución con ozono)": {"duracion": "1 hs 30 min", "precio": "Estimado Gs. 100.000"},
     "Corte de cabello": {"duracion": "45 min", "precio": "Estimado Gs. 60.000"},
@@ -27,7 +28,8 @@ SERVICIOS = {
     "Maquillaje (social / evento)": {"duracion": "1 h", "precio": "Estimado Gs. 100.000"},
     "Combo Maquillaje + Peinado": {"duracion": "2 hs", "precio": "Estimado Gs. 160.000"},
     "Perfilado de cejas / henna": {"duracion": "30 min", "precio": "Estimado Gs. 35.000"},
-    "Limpieza facial":  {"duracion": "30 min", "precio": "Gs. 30.000"},
+    "Limpieza facial":  {"duracion": "30 min", "precio": "Estimado Gs. 30.000"},
+    "Terapia capilar/diagnóstico del cuero cabelludo": {"duracion": "1 hs 30 min ", "precio": "Estimado Gs. 200.000"},
 }
 
 def cargar_turnos():
